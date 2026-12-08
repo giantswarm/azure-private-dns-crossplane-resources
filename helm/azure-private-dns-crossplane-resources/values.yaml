@@ -22,3 +22,5 @@ privateDnsZone:
 virtualNetworkLink:
   # Name of the Azure Private DNS Zone Virtual Network Link to create.
   name: "blob-core-windows-net"
+  # Name of an existing link in Azure that isn't a valid Kubernetes name, such as one with underscores
+  externalName: ""
