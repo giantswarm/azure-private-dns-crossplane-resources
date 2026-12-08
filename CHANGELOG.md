@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Add `virtualNetworkLink.externalName` to observe an existing Virtual Network Link whose Azure name isn't a valid Kubernetes resource name.
+
 ## [0.1.1] - 2026-02-23
 
 ### Fixed
